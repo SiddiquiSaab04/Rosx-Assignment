@@ -1,14 +1,12 @@
-
-import './App.css'
-import { Landing } from './page/Landing'
+import "./App.css";
+import { Landing } from "./page/Landing";
 function App() {
-
-
   return (
-   <>
-   <Landing/>
-   </>
-  )
+    <>
+      <Landing />
+    
+    </>
+  );
 }
 
-export default App
+export default App;
